@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Reframe Menu New Design</title>
-<meta name="claude:search" content="A test version of a cafe and shisha lounge's electronic menu in deep green and beige, in Arabic and English. It opens with an animated logo, shows new items in a swipeable row, and each item opens with a big photo, description, price and calories.">
+<title>Reframe Menu</title>
+<meta name="claude:search" content="The electronic menu of a cafe and shisha lounge in deep green and beige, in Arabic and English. It opens with an animated logo, shows new items in a swipeable row, and each item opens with a big photo, description, price and calories.">
+<meta name="description" content="Reframe Cafe &amp; Shisha Lounge menu · منيو ريفريم">
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--green:#2B3A1B;--deep:#212D14;--beige:#D0B998;--ivory:#F3ECDF;--well:#F1F0E4;--line:rgba(208,185,152,.22);--soft:rgba(208,185,152,.07);--muted:rgba(243,236,223,.62);color-scheme:dark}
@@ -44,14 +45,12 @@ button:focus-visible{outline:2px solid var(--beige);outline-offset:2px}
 <style>
 header{position:relative;text-align:center;padding:26px 16px 10px;background:radial-gradient(ellipse 90% 75% at 50% 25%,#3A4D25 0%,var(--green) 72%)}
 header .logo{width:216px;max-width:60%;margin-top:6px}
-#test{display:inline-block;font-size:10.5px;color:var(--beige);border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin-top:16px}
 #lang{display:flex;width:max-content;margin:14px auto 0;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px}
 #lang button{border:0;background:transparent;border-radius:999px;padding:8px 22px;font-size:13px;font-weight:500;min-height:40px;transition:background .25s,color .25s}
 #lang button.on{background:var(--beige);color:var(--green)}
 </style>
 <header>
   <div class="logo"><img src="img/logo-text.webp" alt="Reframe Cafe &amp; Shisha Lounge"><img src="img/logo-tl.webp" alt=""><img src="img/logo-br.webp" alt=""></div>
-  <div id="test"></div>
   <div id="lang">
     <button type="button" data-l="ar" class="on">العربية</button>
     <button type="button" data-l="en">English</button>
@@ -180,9 +179,9 @@ footer .logo{width:130px;margin-top:26px;opacity:.75}
 <script>
 (() => {
   const T = {
-    ar: {test:'نسخة تجريبية', price:'السعر', cal:'السعرات الحرارية', est:'تقديري', close:'إغلاق', prev:'السابق', next:'التالي', sigs:'اسحب واكتشف', newt:'جديدنا', badge:'جديد',
+    ar: {price:'السعر', cal:'السعرات الحرارية', est:'تقديري', close:'إغلاق', prev:'السابق', next:'التالي', sigs:'اسحب واكتشف', newt:'جديدنا', badge:'جديد',
          al:['تحذير احتمالية وجود مسببات الحساسية','الرجاء أخذ الحيطة و الحذر إذا كنت تعاني من حساسية الطعام','فضلاً اسأل مقدمي الخدمة عن العناصر الغذائية المسببة للحساسية']},
-    en: {test:'Test version', price:'Price', cal:'Calories', est:'Estimated', close:'Close', prev:'Previous', next:'Next', sigs:'Swipe to discover', newt:'New at Reframe', badge:'New',
+    en: {price:'Price', cal:'Calories', est:'Estimated', close:'Close', prev:'Previous', next:'Next', sigs:'Swipe to discover', newt:'New at Reframe', badge:'New',
          al:['Allergen warning','Please take care if you have a food allergy.','Ask our team about ingredients that may cause allergies.']}
   };
   // Items shown in the "New" row at the top, by photo number. Edit this list to change the row.
@@ -206,7 +205,6 @@ footer .logo{width:130px;margin-top:26px;opacity:.75}
     const t = T[L];
     document.documentElement.lang = L;
     document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
-    $('test').textContent = t.test;
     $('lp').textContent = t.price; $('lc').textContent = t.cal; $('ce').textContent = t.est;
     $('x').setAttribute('aria-label', t.close);
     $('prev').setAttribute('aria-label', t.prev); $('next').setAttribute('aria-label', t.next);
