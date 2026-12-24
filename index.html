@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reframe Cafe Lounge</title>
+<meta name="claude:search" content="Bilingual (Arabic and English) website for a cafe and shisha lounge in Jeddah, in deep green and beige. It has a hero with buttons for the menu, Google Maps directions and a WhatsApp table reservation form, a photo gallery, opening hours, address and social links. Like a cafe landing page or restaurant homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"ReFrame Cafe Lounge","telephone":"+966504240968","address":{"@type":"PostalAddress","streetAddress":"Al Fadl, Al-Hamra'a","addressLocality":"Jeddah","postalCode":"23324","addressCountry":"SA"},"geo":{"@type":"GeoCoordinates","latitude":21.5359234,"longitude":39.1710697},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"03:00"}],"sameAs":["https://www.instagram.com/reframelounge.ksa","https://www.youtube.com/@reframelounge","https://www.tiktok.com/@reframelounge","https://www.snapchat.com/@reframelounge"]}</script>
+<style>
+:root{
+/* Layout idea: green hero, ivory story, green menu, ivory gallery, green booking, ivory visit, deep footer. Arches and corner brackets repeat the logo frame. */
+--green:#2B3A1B;--deep:#1D2812;--moss:#3A4D25;--beige:#D0B998;--ivory:#F3ECDF;--well:#F1F0E4;--ink:#222E15;--clay:#6E5C3A;
+--line:rgba(208,185,152,.28);--muted:rgba(243,236,223,.72);--ink-muted:rgba(34,46,21,.74);--ink-line:rgba(34,46,21,.16);
+--display:'El Messiri','Alexandria',serif;--body:'Alexandria',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--green);color:var(--ivory);font-family:var(--body);font-size:16px;line-height:1.7;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:balance}
+button,input,select{font:inherit}
+:focus-visible{outline:2px solid var(--beige);outline-offset:3px}
+.on-ivory :focus-visible{outline-color:var(--green)}
+[hidden]{display:none!important}
+html[lang="ar"] .en{display:none!important}
+html[lang="en"] .ar{display:none!important}
+.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+section[id]{scroll-margin-top:76px}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+[dir="rtl"] .flip{transform:scaleX(-1)}
+.logo{position:relative;aspect-ratio:804/427}
+.logo img{position:absolute;inset:0;width:100%;height:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1.5px solid transparent;font-size:15px;font-weight:600;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-fill{background:var(--beige);color:var(--green)}
+.btn-fill:hover{background:#DCC9AB}
+.btn-line{border-color:rgba(208,185,152,.55);color:var(--ivory)}
+.btn-line:hover{background:rgba(208,185,152,.12);border-color:var(--beige)}
+.btn-dark{background:var(--green);color:var(--ivory)}
+.btn-dark:hover{background:var(--moss)}
+.btn-ghost{border-color:var(--ink-line);color:var(--ink)}
+.btn-ghost:hover{background:rgba(43,58,27,.07);border-color:var(--green)}
+.btn.sm{min-height:42px;padding:0 18px;font-size:14px}
+.eyebrow{font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--beige);margin-bottom:12px}
+.on-ivory .eyebrow{color:var(--clay)}
+h2{font-size:clamp(32px,6vw,52px)}
+.lead{font-size:clamp(16px,2.2vw,18px);color:var(--muted);max-width:56ch}
+.on-ivory .lead{color:var(--ink-muted)}
+.fr{position:relative}
+.fr::before,.fr::after{content:"";position:absolute;width:34px;height:34px;border:3px solid var(--bk,var(--beige));pointer-events:none;z-index:2}
+.fr::before{top:-9px;left:-9px;border-right:0;border-bottom:0}
+.fr::after{bottom:-9px;right:-9px;border-left:0;border-top:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><path d="M6 1v3M10 1v3M14 1v3"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.8L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2z"/><g transform="translate(7 7) scale(.42)"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="M17 2l-5 5-5-5"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></symbol>
+</svg>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:rgba(43,58,27,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:block;width:76px;flex:none}
+.links{display:none;gap:30px;font-size:14px;font-weight:500}
+.links a{text-decoration:none;color:var(--muted);padding:8px 0;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}
+.links a:hover{color:var(--ivory);border-color:var(--beige)}
+.tools{display:flex;align-items:center;gap:10px}
+#lang{display:flex;background:rgba(208,185,152,.08);border:1px solid var(--line);border-radius:999px;padding:3px}
+#lang button{border:0;background:transparent;color:var(--ivory);border-radius:999px;min-width:42px;min-height:36px;padding:0 12px;font-size:13px;font-weight:600;cursor:pointer;transition:background .25s,color .25s}
+#lang button.on{background:var(--beige);color:var(--green)}
+@media (min-width:900px){.links{display:flex}.brand{width:92px}}
+</style>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Reframe">
+      <span class="logo"><img src="img/logo-text.webp" alt="Reframe" width="804" height="427"><img src="img/logo-tl.webp" alt="" width="804" height="427"><img src="img/logo-br.webp" alt="" width="804" height="427"></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#menu"><span class="ar">المنيو</span><span class="en">Menu</span></a>
+      <a href="#frame"><span class="ar">المكان</span><span class="en">The place</span></a>
+      <a href="#reserve"><span class="ar">الحجز</span><span class="en">Reservations</span></a>
+      <a href="#visit"><span class="ar">الموقع</span><span class="en">Visit</span></a>
+    </nav>
+    <div class="tools">
+      <div id="lang" role="group" aria-label="Language">
+        <button type="button" data-l="ar" class="on" aria-label="العربية">ع</button>
+        <button type="button" data-l="en" aria-label="English">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;padding:44px 0 72px;background:radial-gradient(ellipse 80% 70% at 75% 25%,var(--moss) 0%,var(--green) 62%)}
+.hero::before{content:"";position:absolute;inset-inline-end:-120px;top:-60px;width:520px;height:640px;border:1.5px solid rgba(208,185,152,.13);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}
+.hero .wrap{position:relative;display:grid;gap:48px;align-items:center}
+.hero h1{font-size:clamp(64px,17vw,128px);color:var(--ivory);letter-spacing:-.01em;margin-bottom:10px}
+html[lang="en"] .hero h1{font-size:clamp(52px,14vw,104px)}
+.hero .name{font-family:var(--display);font-size:clamp(20px,4vw,26px);color:var(--beige);font-weight:600;margin-bottom:10px}
+.hero .lead{margin-bottom:28px}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px}
+.cta .btn:first-child{grid-column:1/-1}
+.cta .btn{padding:0 14px}
+.open{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:7px 16px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;color:var(--muted)}
+.open i{width:9px;height:9px;border-radius:50%;background:#9BD07A;box-shadow:0 0 0 4px rgba(155,208,122,.2)}
+.open.closed i{background:#E8A27C;box-shadow:0 0 0 4px rgba(232,162,124,.2)}
+.art{position:relative;width:min(78%,330px);margin:8px auto 0}
+.art .arch{aspect-ratio:4/5;border-radius:999px 999px 26px 26px;overflow:hidden;background:var(--moss)}
+.art .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.art .badge{position:absolute;left:-26px;bottom:34px;width:112px;height:112px;border-radius:50%;background:var(--well);border:5px solid var(--green);overflow:hidden;z-index:3;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.art .badge img{width:100%;height:100%;object-fit:cover;transform:scale(.9)}
+.art .fr::before{top:34px}
+@media (min-width:860px){
+ .hero{padding:72px 0 104px}
+ .hero .wrap{grid-template-columns:1.1fr .9fr;gap:64px}
+ .art{width:min(100%,400px);margin:0}
+ .art .badge{width:136px;height:136px;left:-42px}
+}
+</style>
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow"><span class="ar">كافيه ولاونج · الحمراء، جدة</span><span class="en">Cafe &amp; Shisha Lounge · Al-Hamra, Jeddah</span></p>
+      <h1 id="h-hero"><span class="ar">حياكم</span><span class="en">Welcome</span></h1>
+      <p class="name">ReFrame Cafe Lounge</p>
+      <p class="lead"><span class="ar">مكانك الجديد للقهوة والروقان في جدة.</span><span class="en">A refined cafe experience in Jeddah.</span></p>
+      <div class="cta">
+        <a class="btn btn-fill" href="menu/"><svg class="i"><use href="#i-cup"/></svg><span class="ar">عرض المنيو</span><span class="en">View Menu</span></a>
+        <a class="btn btn-line" href="https://maps.app.goo.gl/hieHNvxmzyRawboaA" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span class="ar">الموقع</span><span class="en">Get Directions</span></a>
+        <a class="btn btn-line" data-wa-generic href="https://wa.me/966504240968?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%81%D9%8A%20Reframe." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg><span class="ar">احجز طاولة</span><span class="en">Book a table</span></a>
+      </div>
+      <div id="open" class="open" role="status"><i></i><span id="open-t"></span></div>
+    </div>
+    <div class="art">
+      <div class="fr"><div class="arch"><img src="img/photos/green-wall.webp" alt="" width="444" height="700"></div></div>
+      <div class="badge"><img src="img/p/3.webp" alt="" width="500" height="500"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.story{background:var(--ivory);color:var(--ink);padding:clamp(64px,10vw,120px) 0}
+.story .top2{display:grid;gap:48px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{padding:8px 18px;border:1px solid var(--ink-line);border-radius:999px;font-size:14px;font-weight:500}
+.trio{position:relative;width:min(100%,440px);aspect-ratio:1/1;margin-inline:auto}
+.trio .c{position:absolute;border-radius:50%;background:var(--well);overflow:hidden;border:3px solid var(--green);box-shadow:0 18px 40px rgba(33,45,20,.18)}
+.trio .c img{width:100%;height:100%;object-fit:cover;transform:scale(.8)}
+.trio .c1{width:60%;height:60%;top:0;left:0}
+.trio .c2{width:46%;height:46%;top:10%;right:0}
+.trio .c3{width:52%;height:52%;bottom:0;left:26%}
+.diff{margin-top:clamp(56px,9vw,96px);padding-top:clamp(40px,6vw,64px);border-top:1px solid var(--ink-line)}
+.diff .head{display:grid;gap:14px;margin-bottom:34px}
+.cells{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cell{display:flex;flex-direction:column;gap:16px;padding:22px 20px;border:1px solid var(--ink-line);border-radius:22px 22px 8px 8px;background:rgba(255,255,255,.35)}
+.cell .ring{width:52px;height:52px;border-radius:50%;background:var(--green);color:var(--beige);display:grid;place-items:center}
+.cell h3{font-size:clamp(18px,2.6vw,22px)}
+@media (min-width:860px){
+ .story .top2{grid-template-columns:1.05fr .95fr;gap:72px}
+ .cells{grid-template-columns:repeat(4,1fr);gap:18px}
+ .diff .head{grid-template-columns:1fr 1fr;align-items:end;gap:48px}
+}
+</style>
+<section class="story on-ivory" aria-labelledby="h-story">
+  <div class="wrap">
+    <div class="top2">
+      <div>
+        <h2 id="h-story"><span class="ar">فريم جديد ليومك</span><span class="en">A new frame for your day</span></h2>
+        <p class="lead" style="margin-top:18px"><span class="ar">قهوة، حلى، ساندويتش، ومشروبات في أجواء رايقة.</span><span class="en">Coffee, desserts, sandwiches and drinks in a relaxed atmosphere.</span></p>
+        <div class="chips">
+          <span><span class="ar">قهوة</span><span class="en">Coffee</span></span>
+          <span><span class="ar">حلى</span><span class="en">Desserts</span></span>
+          <span><span class="ar">ساندويتشات</span><span class="en">Sandwiches</span></span>
+          <span><span class="ar">مشروبات</span><span class="en">Drinks</span></span>
+        </div>
+      </div>
+      <div class="trio" aria-hidden="true">
+        <div class="c c1"><img src="img/p/3.webp" alt="" width="500" height="500" loading="lazy"></div>
+        <div class="c c2"><img src="img/p/55.webp" alt="" width="500" height="500" loading="lazy"></div>
+        <div class="c c3"><img src="img/p/91.webp" alt="" width="500" height="500" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="diff">
+      <div class="head">
+        <h2><span class="ar">القعدة عندنا غير</span><span class="en">Hanging out here is different</span></h2>
+        <p class="lead"><span class="ar">مشروبات مميزة، ساندويتشات، مباريات، وزوايا تستاهل التصوير.</span><span class="en">Special drinks, sandwiches, matches, and corners worth photographing.</span></p>
+      </div>
+      <div class="cells">
+        <div class="cell"><span class="ring"><svg class="i"><use href="#i-cup"/></svg></span><h3><span class="ar">مشروبات مميزة</span><span class="en">Special drinks</span></h3></div>
+        <div class="cell"><span class="ring"><svg class="i"><use href="#i-layers"/></svg></span><h3><span class="ar">ساندويتشات</span><span class="en">Sandwiches</span></h3></div>
+        <div class="cell"><span class="ring"><svg class="i"><use href="#i-tv"/></svg></span><h3><span class="ar">مباريات</span><span class="en">Matches</span></h3></div>
+        <div class="cell"><span class="ring"><svg class="i"><use href="#i-camera"/></svg></span><h3><span class="ar">زوايا تستاهل التصوير</span><span class="en">Corners worth photographing</span></h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.menu{padding:clamp(64px,10vw,120px) 0;background:linear-gradient(180deg,var(--green) 0%,var(--deep) 100%)}
+.menu .head{display:grid;gap:14px;margin-bottom:40px;max-width:720px}
+.menu h2 em{display:block;font-style:normal;color:var(--beige)}
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:14px;text-decoration:none;padding:0 0 18px;border:1px solid var(--line);border-radius:999px 999px 18px 18px;background:rgba(208,185,152,.06);transition:transform .25s,border-color .25s,background .25s}
+.cat:hover{transform:translateY(-4px);border-color:var(--beige);background:rgba(208,185,152,.12)}
+.cat .ph{width:100%;aspect-ratio:1/1;border-radius:999px 999px 0 0;background:var(--well);overflow:hidden}
+.cat .ph img{width:100%;height:100%;object-fit:cover;transform:scale(.86)}
+.cat b{font-family:var(--display);font-size:20px;font-weight:700;text-align:center;padding-inline:10px;line-height:1.3}
+.cat:last-child{grid-column:1/-1;max-width:calc(50% - 8px);justify-self:center;width:100%}
+.menu .go{margin-top:40px;display:flex;justify-content:center}
+@media (min-width:860px){
+ .cats{grid-template-columns:repeat(5,1fr);gap:18px}
+ .cat:last-child{grid-column:auto;max-width:none}
+}
+</style>
+<section class="menu" id="menu" aria-labelledby="h-menu">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow"><span class="ar">المنيو</span><span class="en">Menu</span></p>
+      <h2 id="h-menu"><span class="ar">طلبات على جوّك…<em>وتجربة تكمل طلعتك</em></span><span class="en">Orders to match your mood…<em>and an experience that completes your outing</em></span></h2>
+    </div>
+    <div class="cats">
+      <a class="cat" href="menu/"><span class="ph"><img src="img/p/91.webp" alt="" width="500" height="500" loading="lazy"></span><b><span class="ar">ساندويتشات</span><span class="en">Sandwiches</span></b></a>
+      <a class="cat" href="menu/"><span class="ph"><img src="img/p/34.webp" alt="" width="500" height="500" loading="lazy"></span><b><span class="ar">مشروبات</span><span class="en">Drinks</span></b></a>
+      <a class="cat" href="menu/"><span class="ph"><img src="img/p/3.webp" alt="" width="500" height="500" loading="lazy"></span><b><span class="ar">قهوة</span><span class="en">Coffee</span></b></a>
+      <a class="cat" href="menu/"><span class="ph"><img src="img/p/55.webp" alt="" width="500" height="500" loading="lazy"></span><b><span class="ar">حلى</span><span class="en">Desserts</span></b></a>
+      <a class="cat" href="menu/"><span class="ph"><img src="img/p/52.webp" alt="" width="500" height="500" loading="lazy"></span><b><span class="ar">دلّل جوّك</span><span class="en">Reframe your vibe</span></b></a>
+    </div>
+    <div class="go"><a class="btn btn-fill" href="menu/"><svg class="i"><use href="#i-cup"/></svg><span class="ar">عرض المنيو</span><span class="en">View Menu</span><svg class="i flip"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<style>
+.frame{background:var(--ivory);color:var(--ink);padding:clamp(64px,10vw,120px) 0;--bk:var(--green)}
+.frame .head{display:grid;gap:18px;margin-bottom:40px}
+.frame .head .btn{justify-self:start}
+.rail-wrap{position:relative}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:14px 12px 6px;margin-inline:-12px}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{margin:0;flex:0 0 min(80%,360px);min-width:0;scroll-snap-align:start}
+.rail .fr{border-radius:6px}
+.rail img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:6px;background:var(--well)}
+.rail figcaption{margin-top:14px;font-weight:500;font-size:15px;color:var(--ink-muted)}
+.nav{display:flex;gap:10px;margin-top:22px}
+.nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink-line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.nav button:hover{background:var(--green);color:var(--ivory);border-color:var(--green)}
+@media (min-width:860px){
+ .frame .head{grid-template-columns:1.2fr 1fr;align-items:end;gap:48px}
+ .frame .head .btn{justify-self:end}
+}
+</style>
+<section class="frame on-ivory" id="frame" aria-labelledby="h-frame">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2 id="h-frame"><span class="ar">خذ فريمك</span><span class="en">Take your frame</span></h2>
+        <p class="lead" style="margin-top:16px"><span class="ar">جلسة أصحاب، مباراة حماسية، أو طلعة هادية… كل زيارة لها جوّها.</span><span class="en">A get-together with friends, an exciting match, or a quiet outing. Every visit has its own mood.</span></p>
+      </div>
+      <a class="btn btn-dark" href="https://maps.app.goo.gl/hieHNvxmzyRawboaA" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span class="ar">الموقع</span><span class="en">Get Directions</span></a>
+    </div>
+    <div class="rail-wrap">
+      <div class="rail" id="rail" tabindex="0" role="region" aria-label="Photos">
+        <figure><div class="fr"><img src="img/photos/interior.webp" alt="" width="500" height="400" loading="lazy"></div><figcaption><span class="ar">الجلسة الخضراء</span><span class="en">The green lounge</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/photos/entrance.webp" alt="" width="500" height="400" loading="lazy"></div><figcaption><span class="ar">المدخل</span><span class="en">The entrance</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/photos/coffee-bar.webp" alt="" width="500" height="400" loading="lazy"></div><figcaption><span class="ar">ركن القهوة</span><span class="en">The coffee bar</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/photos/logo-wall.webp" alt="" width="500" height="400" loading="lazy"></div><figcaption><span class="ar">جدار الشعار</span><span class="en">The logo wall</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/photos/photo-frame.webp" alt="" width="500" height="400" loading="lazy"></div><figcaption><span class="ar">ركن التصوير</span><span class="en">The photo corner</span></figcaption></figure>
+      </div>
+      <div class="nav">
+        <button type="button" id="prev" aria-label="Previous"><svg class="i flip"><use href="#i-left"/></svg></button>
+        <button type="button" id="next" aria-label="Next"><svg class="i flip"><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.reserve{padding:clamp(64px,10vw,120px) 0;background:radial-gradient(ellipse 70% 60% at 20% 20%,var(--moss) 0%,var(--green) 65%)}
+.reserve .grid{display:grid;gap:40px;align-items:start}
+.reserve .side{display:grid;gap:18px;align-content:start}
+.reserve .side .btn{justify-self:start}
+.card{background:var(--ivory);color:var(--ink);border-radius:30px 30px 10px 10px;padding:clamp(22px,4vw,36px);color-scheme:light;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.card h3{font-size:24px;margin-bottom:20px}
+.field{display:grid;gap:7px;margin-bottom:16px;min-width:0}
+.field label{font-size:13.5px;font-weight:500;color:var(--ink-muted)}
+.field label small{font-weight:400}
+.field input,.field select{display:block;width:100%;min-width:0;max-width:100%;min-height:50px;padding:0 14px;-webkit-appearance:none;appearance:none;border:1.5px solid var(--ink-line);border-radius:12px;background:#fff;color:var(--ink);font-size:16px;font-family:var(--body)}
+.field select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23222E15' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat left 14px center;padding-inline-end:14px}
+[dir="ltr"] .field select{background-position:right 14px center}
+[dir="rtl"] .field select{padding-left:38px}
+[dir="ltr"] .field select{padding-right:38px}
+.field input:focus,.field select:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#f-msg{min-height:24px;margin:2px 0 12px;font-size:14px;color:#8A2B1B;font-weight:500}
+#f-send{width:100%;background:var(--green);color:var(--ivory)}
+#f-send:hover{background:var(--moss)}
+.card .hint{margin-top:14px;font-size:13px;color:var(--ink-muted);text-align:center}
+@media (min-width:860px){.reserve .grid{grid-template-columns:.85fr 1.15fr;gap:72px}}
+</style>
+<section class="reserve" id="reserve" aria-labelledby="h-res">
+  <div class="wrap grid">
+    <div class="side">
+      <p class="eyebrow" style="margin:0"><span class="ar">الحجز</span><span class="en">Reservations</span></p>
+      <h2 id="h-res"><span class="ar">احجز طاولتك</span><span class="en">Reserve a table</span></h2>
+      <p class="lead"><span class="ar">اختر اليوم والوقت وعدد الأشخاص، ونجهز لك رسالة الحجز على واتساب.</span><span class="en">Pick the day, time and number of guests, and we prepare your booking message on WhatsApp.</span></p>
+      <p class="lead"><span class="ar">للمجموعات الكبيرة أو أي طلب خاص، راسلنا مباشرة.</span><span class="en">For large groups or any special request, message us directly.</span></p>
+      <a class="btn btn-line" data-wa-generic href="https://wa.me/966504240968?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%81%D9%8A%20Reframe." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg><span class="ar">راسلنا على واتساب</span><span class="en">Message us on WhatsApp</span></a>
+    </div>
+    <form class="card" id="rform" novalidate>
+      <h3><span class="ar">تفاصيل الحجز</span><span class="en">Booking details</span></h3>
+      <div class="field"><label for="f-name"><span class="ar">الاسم</span><span class="en">Name</span></label><input id="f-name" type="text" autocomplete="name" data-ph-ar="اسمك" data-ph-en="Your name"></div>
+      <div class="row2">
+        <div class="field"><label for="f-guests"><span class="ar">عدد الأشخاص</span><span class="en">Guests</span></label><select id="f-guests"></select></div>
+        <div class="field"><label for="f-date"><span class="ar">التاريخ</span><span class="en">Date</span></label><input id="f-date" type="date"></div>
+      </div>
+      <div class="field"><label for="f-time"><span class="ar">الوقت</span><span class="en">Time</span></label><select id="f-time"></select></div>
+      <div class="field"><label for="f-note"><span class="ar">ملاحظات <small>(اختياري)</small></span><span class="en">Notes <small>(optional)</small></span></label><input id="f-note" type="text" data-ph-ar="مثلاً: مناسبة، مباراة، شيشة" data-ph-en="For example: occasion, match, shisha"></div>
+      <p id="f-msg" role="alert"></p>
+      <a id="f-send" class="btn" href="https://wa.me/966504240968" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg><span class="ar">أرسل الحجز عبر واتساب</span><span class="en">Send booking on WhatsApp</span></a>
+      <p class="hint"><span class="ar">يفتح واتساب برسالة جاهزة بتفاصيل حجزك. اضغط إرسال هناك لإكمال الحجز.</span><span class="en">WhatsApp opens with your booking details ready. Press send there to finish.</span></p>
+    </form>
+  </div>
+</section>
+
+<style>
+.visit{background:var(--ivory);color:var(--ink);padding:clamp(64px,10vw,120px) 0}
+.visit .head{margin-bottom:36px}
+.visit .cols{display:grid;gap:20px}
+.box{border:1px solid var(--ink-line);border-radius:24px 24px 8px 8px;padding:clamp(20px,3.5vw,30px);background:rgba(255,255,255,.4)}
+.box h3{display:flex;align-items:center;gap:10px;font-size:22px;margin-bottom:16px}
+.box h3 .i{color:var(--clay)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:12px 10px;border-bottom:1px solid var(--ink-line);font-size:15.5px}
+.hours li:last-child{border-bottom:0}
+.hours li.today{background:var(--green);color:var(--ivory);border-radius:10px;border-bottom-color:transparent}
+.hours li span:last-child{font-variant-numeric:tabular-nums;text-align:end;white-space:nowrap}
+.lines{display:grid;gap:18px}
+.line{display:flex;gap:14px;align-items:flex-start}
+.line .i{margin-top:5px;color:var(--clay)}
+.line small{display:block;font-size:13px;color:var(--ink-muted)}
+.line a{font-weight:500}
+.mapcard{position:relative;overflow:hidden;border-radius:26px 26px 8px 8px;background:var(--green);color:var(--ivory);padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;justify-content:flex-end;gap:22px;min-height:420px}
+.mapcard svg.art2{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mapcard>*:not(svg.art2){position:relative}
+.mapcard .pinbig{width:64px;height:64px;border-radius:50% 50% 50% 8px;transform:rotate(-45deg);background:var(--beige);display:grid;place-items:center;color:var(--green)}
+.mapcard .pinbig .i{transform:rotate(45deg);width:28px;height:28px}
+.mapcard h3{font-size:28px}
+.mapcard p.addr{color:var(--muted);max-width:34ch}
+.mapcard .btns{display:grid;gap:12px}
+@media (min-width:560px){.mapcard .btns{grid-template-columns:1fr 1fr}}
+@media (min-width:860px){.visit .cols{grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}.visit .left{display:grid;gap:20px;align-content:start}}
+</style>
+<section class="visit on-ivory" id="visit" aria-labelledby="h-visit">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow"><span class="ar">الموقع وأوقات الدوام</span><span class="en">Location and opening hours</span></p>
+      <h2 id="h-visit"><span class="ar">حياكم في الحمراء</span><span class="en">Find us in Al-Hamra</span></h2>
+    </div>
+    <div class="cols">
+      <div class="left">
+        <div class="box">
+          <h3><svg class="i"><use href="#i-clock"/></svg><span class="ar">أوقات الدوام</span><span class="en">Opening hours</span></h3>
+          <ul class="hours" id="hours">
+            <li class="today"><span><span class="ar">كل يوم</span><span class="en">Every day</span></span><span id="h-a"></span></li>
+          </ul>
+        </div>
+        <div class="box">
+          <div class="lines">
+            <div class="line"><svg class="i"><use href="#i-pin"/></svg><div><span class="ar">الفضل، الحمراء، جدة 23324، المملكة العربية السعودية</span><span class="en">Al Fadl, Al-Hamra'a, Jeddah 23324, Saudi Arabia</span></div></div>
+            <div class="line"><svg class="i"><use href="#i-phone"/></svg><div><a href="tel:+966504240968"><bdi dir="ltr">+966 50 424 0968</bdi></a><small><span class="ar">اتصال أو واتساب</span><span class="en">Call or WhatsApp</span></small></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="mapcard">
+        <svg class="art2" viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="#D0B998" stroke-opacity=".14" stroke-width="1.5">
+            <circle cx="300" cy="120" r="60"/><circle cx="300" cy="120" r="110"/><circle cx="300" cy="120" r="170"/><circle cx="300" cy="120" r="240"/>
+            <path d="M-20 300 C 90 260, 160 340, 260 290 S 400 250, 440 280"/><path d="M-20 360 C 80 330, 170 400, 280 350 S 410 330, 440 350"/>
+            <path d="M60 -20 C 90 80, 40 160, 90 240 S 130 380, 110 440"/>
+          </g>
+        </svg>
+        <span class="pinbig"><svg class="i"><use href="#i-pin"/></svg></span>
+        <div>
+          <h3>ReFrame Cafe Lounge</h3>
+          <p class="addr" style="margin-top:8px"><span class="ar">الفضل، الحمراء، جدة</span><span class="en">Al Fadl, Al-Hamra'a, Jeddah</span></p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-fill" href="https://maps.app.goo.gl/hrTNsButnBCYrytN7" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span class="ar">افتح في خرائط قوقل</span><span class="en">Open in Google Maps</span></a>
+          <a class="btn btn-line" href="https://maps.app.goo.gl/hieHNvxmzyRawboaA" target="_blank" rel="noopener"><svg class="i flip"><use href="#i-arrow"/></svg><span class="ar">الاتجاهات</span><span class="en">Get Directions</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:var(--ivory);padding:clamp(56px,8vw,88px) 0 calc(36px + 0px)}
+.foot{display:grid;gap:40px}
+.foot .logo{width:150px}
+.foot .tag{color:var(--muted);margin-top:14px;max-width:34ch}
+.ig{display:flex;align-items:center;gap:18px;padding:22px;border:1px solid var(--line);border-radius:24px 24px 8px 8px;text-decoration:none;background:rgba(208,185,152,.06);transition:border-color .2s,background .2s}
+.ig:hover{border-color:var(--beige);background:rgba(208,185,152,.12)}
+.ig .ico{width:56px;height:56px;border-radius:50%;background:var(--beige);color:var(--green);display:grid;place-items:center;flex:none}
+.ig .ico .i{width:26px;height:26px}
+.ig b{display:block;font-family:var(--display);font-size:22px}
+.ig p{font-size:14px;color:var(--muted);line-height:1.6;margin-top:4px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.pills a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14.5px;font-weight:500;transition:border-color .2s,background .2s}
+.pills a:hover{border-color:var(--beige);background:rgba(208,185,152,.1)}
+.foot h4{margin:0 0 4px;font-family:var(--display);font-size:20px}
+.legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+@media (min-width:860px){.foot{grid-template-columns:1fr 1.2fr;gap:72px;align-items:start}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="logo"><img src="img/logo-text.webp" alt="Reframe Cafe &amp; Shisha Lounge" width="804" height="427" loading="lazy"><img src="img/logo-tl.webp" alt="" width="804" height="427" loading="lazy"><img src="img/logo-br.webp" alt="" width="804" height="427" loading="lazy"></div>
+        <p class="tag"><span class="ar">مكانك الجديد للقهوة والروقان في جدة.</span><span class="en">A refined cafe experience in Jeddah.</span></p>
+        <div class="pills">
+          <a href="menu/"><span class="ar">المنيو</span><span class="en">Menu</span></a>
+          <a href="https://maps.app.goo.gl/hrTNsButnBCYrytN7" target="_blank" rel="noopener"><span class="ar">الموقع</span><span class="en">Location</span></a>
+          <a href="#reserve"><span class="ar">الحجز</span><span class="en">Reservations</span></a>
+        </div>
+      </div>
+      <div>
+        <h4><span class="ar">تابعنا</span><span class="en">Follow us</span></h4>
+        <a class="ig" href="https://www.instagram.com/reframelounge.ksa" target="_blank" rel="noopener">
+          <span class="ico"><svg class="i"><use href="#i-insta"/></svg></span>
+          <span dir="ltr" style="text-align:left;flex:1;min-width:0"><b>@reframelounge.ksa</b><p>Cafe &amp; Lounge · Coffee made for your mood<br>Desserts, drinks &amp; bites, vibes<br>Matches · Jeddah - Al Hamra</p></span>
+        </a>
+        <div class="pills">
+          <a href="https://www.youtube.com/@reframelounge" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.tiktok.com/@reframelounge" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.snapchat.com/@reframelounge" target="_blank" rel="noopener">Snapchat</a>
+        </div>
+      </div>
+    </div>
+    <p class="legal"><span class="ar">جميع الحقوق محفوظة لـ RE FRAME.</span><span class="en">All rights reserved to RE FRAME.</span></p>
+  </div>
+</footer>
+
+<style>
+.dock{position:fixed;inset-inline:12px;bottom:12px;z-index:40;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px;padding:8px;border-radius:999px;background:rgba(29,40,18,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:0 12px 34px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .35s ease}
+.dock.show{transform:none}
+.dock .btn{min-height:46px;padding:0 10px;gap:7px;font-size:13.5px}
+@media (min-width:860px){.dock{display:none}}
+@media (max-width:859px){footer{padding-bottom:104px}}
+</style>
+<nav class="dock" id="dock" aria-label="Quick actions">
+  <a class="btn btn-fill" href="menu/"><svg class="i"><use href="#i-cup"/></svg><span class="ar">المنيو</span><span class="en">Menu</span></a>
+  <a class="btn btn-line" href="https://maps.app.goo.gl/hieHNvxmzyRawboaA" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span class="ar">الموقع</span><span class="en">Map</span></a>
+  <a class="btn btn-line" href="#reserve"><svg class="i"><use href="#i-wa"/></svg><span class="ar">احجز</span><span class="en">Book</span></a>
+</nav>
+
+<script>
+(function(){
+  /* Settings: change these in one place. */
+  var WA='966504240968';
+  var OPEN=8,CLOSE=27; /* every day 8:00 AM to 3:00 AM the next morning (27 = 24 + 3) */
+  var OFFSET=3; /* Jeddah is UTC+3 all year */
+  var DAYS={ar:['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']};
+  var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var root=document.documentElement,lang='ar';
+  var $=function(id){return document.getElementById(id)};
+
+  function now(){var d=new Date(Date.now()+OFFSET*3600000);return{day:d.getUTCDay(),mins:d.getUTCHours()*60+d.getUTCMinutes(),date:d.toISOString().slice(0,10)}}
+  function pad(n){return n<10?'0'+n:''+n}
+  function fmt(h,m){h=h%24;var ar=lang==='ar',p=h<12?(ar?'ص':'AM'):(ar?'م':'PM');return(h%12||12)+':'+pad(m||0)+' '+p}
+  function dayOf(s){return new Date(s+'T00:00:00Z').getUTCDay()}
+  function slots(s){
+    var n=now(),out=[];
+    for(var m=OPEN*60;m<=(CLOSE-1)*60;m+=30){if(s===n.date&&m<n.mins+30)continue;out.push(m)}
+    return out;
+  }
+  function nextOpenDate(){
+    var n=now(),d=new Date(n.date+'T00:00:00Z');
+    for(var i=0;i<8;i++){var s=d.toISOString().slice(0,10);if(slots(s).length)return s;d.setUTCDate(d.getUTCDate()+1)}
+    return n.date;
+  }
+
+  /* Open now chip and hours */
+  function renderOpen(){
+    var n=now(),ar=lang==='ar',open=n.mins>=OPEN*60||n.mins<(CLOSE-24)*60,txt;
+    if(open)txt=(ar?'مفتوح الآن · حتى ':'Open now · until ')+fmt(CLOSE,0);
+    else txt=(ar?'مغلق الآن · يفتح اليوم ':'Closed now · opens today ')+fmt(OPEN,0);
+    $('open').classList.toggle('closed',!open);$('open-t').textContent=txt;
+    $('h-a').textContent=fmt(OPEN,0)+' – '+fmt(CLOSE,0);
+  }
+
+  /* Reservation form */
+  var fName=$('f-name'),fGuests=$('f-guests'),fDate=$('f-date'),fTime=$('f-time'),fNote=$('f-note'),fSend=$('f-send'),fMsg=$('f-msg');
+  function initGuests(){for(var i=1;i<=20;i++){var o=document.createElement('option');o.value=i;o.textContent=i;fGuests.appendChild(o)}fGuests.value='2'}
+  function slotLabel(m){return fmt(Math.floor(m/60),m%60)+(m>=1440?(lang==='ar'?' (بعد منتصف الليل)':' (after midnight)'):'')}
+  function fillTimes(){
+    var keep=fTime.value,list=slots(fDate.value);fTime.innerHTML='';
+    if(!list.length){var o=document.createElement('option');o.value='';o.textContent=lang==='ar'?'لا توجد أوقات':'No times available';fTime.appendChild(o);return}
+    list.forEach(function(m){var o=document.createElement('option');o.value=''+m;o.textContent=slotLabel(m);fTime.appendChild(o)});
+    if(keep&&list.some(function(m){return ''+m===keep}))fTime.value=keep;
+  }
+  function problem(){
+    var ar=lang==='ar';
+    if(!fName.value.trim())return ar?'اكتب اسمك.':'Please enter your name.';
+    if(!fDate.value)return ar?'اختر التاريخ.':'Please choose a date.';
+    if(fDate.value<now().date)return ar?'اختر تاريخاً من اليوم فصاعداً.':'Please choose today or a later date.';
+    if(!fTime.value)return ar?'لا توجد أوقات متاحة في هذا اليوم. اختر يوماً آخر.':'No times left on this day. Please choose another day.';
+    return '';
+  }
+  function message(){
+    var ar=lang==='ar',d=fDate.value.split('-'),dn=DAYS[lang][dayOf(fDate.value)],tm=+fTime.value;
+    var date=ar?dn+' '+d[2]+'/'+d[1]+'/'+d[0]:dn+', '+(+d[2])+' '+MONTHS[+d[1]-1]+' '+d[0];
+    var L=ar?['السلام عليكم، أبي أحجز طاولة في Reframe.','الاسم: ','عدد الأشخاص: ','التاريخ: ','الوقت: ','ملاحظات: ']:['Hello, I would like to book a table at Reframe.','Name: ','Guests: ','Date: ','Time: ','Notes: '];
+    var late=tm>=1440?(ar?' (بعد منتصف ليلة '+dn+')':' (after midnight, night of '+dn+')'):'';
+    var t=[L[0],L[1]+fName.value.trim(),L[2]+fGuests.value,L[3]+date,L[4]+fmt(Math.floor(tm/60),tm%60)+late];
+    if(fNote.value.trim())t.push(L[5]+fNote.value.trim());
+    return t.join('\n');
+  }
+  function refreshLink(){
+    var p=problem();
+    fSend.href=p?'https://wa.me/'+WA:'https://wa.me/'+WA+'?text='+encodeURIComponent(message());
+  }
+  function onDate(){fillTimes();refreshLink()}
+  fDate.addEventListener('input',onDate);fDate.addEventListener('change',onDate);
+  [fName,fGuests,fTime,fNote].forEach(function(e){e.addEventListener('input',function(){fMsg.textContent='';refreshLink()});e.addEventListener('change',refreshLink)});
+  fSend.addEventListener('click',function(e){var p=problem();if(p){e.preventDefault();fMsg.textContent=p;refreshLink()}else{fMsg.textContent=''}});
+  $('rform').addEventListener('submit',function(e){e.preventDefault();var p=problem();if(p){fMsg.textContent=p}else{fSend.click()}});
+
+  initGuests();
+  var n0=now();fDate.min=n0.date;fDate.value=nextOpenDate();fillTimes();
+
+  /* Language */
+  function setLang(l){
+    lang=l;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+    var bs=document.querySelectorAll('#lang button');
+    for(var i=0;i<bs.length;i++)bs[i].classList.toggle('on',bs[i].getAttribute('data-l')===l);
+    [fName,fNote].forEach(function(e){e.placeholder=e.getAttribute('data-ph-'+l)});
+    var g=document.querySelectorAll('[data-wa-generic]'),msg=l==='ar'?'السلام عليكم، أبي أحجز طاولة في Reframe.':'Hello, I would like to book a table at Reframe.';
+    for(var j=0;j<g.length;j++)g[j].href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+    $('prev').setAttribute('aria-label',l==='ar'?'السابق':'Previous');$('next').setAttribute('aria-label',l==='ar'?'التالي':'Next');
+    $('rail').setAttribute('aria-label',l==='ar'?'صور المكان':'Photos of the place');
+    document.title=l==='ar'?'ريفريم كافيه لاونج':'Reframe Cafe Lounge';
+    var keep=fTime.value;fillTimes();renderOpen();refreshLink();
+    try{localStorage.setItem('rf-lang',l)}catch(e){}
+  }
+  document.querySelector('#lang').addEventListener('click',function(e){var b=e.target.closest('button[data-l]');if(b)setLang(b.getAttribute('data-l'))});
+  var saved='ar';try{saved=localStorage.getItem('rf-lang')||'ar'}catch(e){}
+  setLang(saved==='en'?'en':'ar');
+
+  /* Photo rail */
+  var rail=$('rail');
+  function step(dir){var rtl=root.dir==='rtl',w=rail.querySelector('figure').getBoundingClientRect().width+18;rail.scrollBy({left:dir*(rtl?-1:1)*w,behavior:'smooth'})}
+  $('prev').addEventListener('click',function(){step(-1)});$('next').addEventListener('click',function(){step(1)});
+  rail.addEventListener('keydown',function(e){
+    var rtl=root.dir==='rtl';
+    if(e.key==='ArrowRight'){e.preventDefault();step(rtl?-1:1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();step(rtl?1:-1)}
+  });
+
+  /* Quick-action dock appears once the hero buttons scroll away */
+  var dock=$('dock'),cta=document.querySelector('.cta');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){dock.classList.toggle('show',!en[0].isIntersecting&&en[0].boundingClientRect.top<0)},{threshold:0}).observe(cta);
+  }else{dock.classList.add('show')}
+  setInterval(renderOpen,60000);
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
